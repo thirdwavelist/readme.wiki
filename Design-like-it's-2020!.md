@@ -17,22 +17,13 @@ To build an extendable, scalable backend and front-end clients that conforms the
 // Component diagram
 
 ### Back-end
-
 Requirements:
-- 
-- 
 
 ### Front-end (Web)
-
 Requirements:
-- 
-- 
 
 ### Front-end (Android)
-
 Requirements:
-- 
-- 
 
 ## Conclusions
 
