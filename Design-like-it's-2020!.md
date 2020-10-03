@@ -16,14 +16,11 @@ To build an extendable, scalable backend and front-end clients that conforms the
 
 // Component diagram
 
-### Back-end
-Requirements:
+### Sub-systems
 
-### Front-end (Web)
-Requirements:
-
-### Front-end (Android)
-Requirements:
+- [Backend design review]()
+- [Web design review]()
+- [App design review]()
 
 ## Conclusions
 
