@@ -18,7 +18,7 @@ To build an extendable, scalable backend and front-end clients that conforms the
 
 ### Sub-systems
 
-- [Backend design review](/thirdwavelist/readme/wiki/Design-review:-Backend-service-for-ThirdWaveList)
+- [Backend design review](/thirdwavelist/readme/wiki/Design-review:-Backend-system-for-ThirdWaveList)
 - [Web design review](/thirdwavelist/readme/wiki/Design-review:-Front-end-solution-for-ThirdWaveList)
 - App design reviews:
   - [Android design review](/thirdwavelist/readme/wiki/Design-review:-Android-application-for-ThirdWaveList)
